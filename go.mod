@@ -1,4 +1,4 @@
-module github.com/Velocidex/zip
+module github.com/bbfh-dev/lib-zip
 
 go 1.13
 
