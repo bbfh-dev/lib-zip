@@ -63,7 +63,7 @@ func (self DefaultTmpfileProvider) TempFile() (TempFile, error) {
 	}
 
 	return &DefaultTempFile{
-		Writer: bufio.NewWriterSize(fd, 1024*1204),
+		Writer: bufio.NewWriterSize(fd, 64*1024),
 		fd:     fd,
 	}, nil
 }
